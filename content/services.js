@@ -1,0 +1,46 @@
+export default {
+  name: 'services',
+  singular: 'Service',
+  plural: 'Services',
+  path: '/services',
+  icon: 'tag',
+  sort: 'order',
+  intro: 'What we do, how long it takes and what it costs.',
+  // How services look on the website, see site/items.jsx.
+  show: {
+    look: 'cards',
+    card: ['price', 'duration'],
+    facts: ['price', 'priceNote', 'duration', 'area'],
+    home: { title: 'What we can do for you' },
+    ask: 'Ask about this service',
+    message: 'I am interested in "{title}".',
+    others: 'Other services',
+    none: 'Our list of services is on the way. Tell us what you need, and we will help you directly.',
+    googleTitle: 'Our services and prices',
+    googleText: 'Every service with its price, how long it takes and what is included, so you know what to expect before you call.',
+  },
+  fields: [
+    { name: 'title', label: 'Name of the service', type: 'text', required: true, maxLength: 90 },
+    { name: 'summary', label: 'Short summary', type: 'textarea', required: true, maxLength: 220, help: 'One or two sentences. Shown on cards and in Google.' },
+    { name: 'price', label: 'Price', type: 'number', money: true, from: true, empty: 'Ask for price', help: 'Numbers only. It is shown as "From". Leave empty to show "Ask for price".' },
+    { name: 'priceNote', label: 'Price includes', type: 'text', maxLength: 90, help: 'For example: visit and one hour of work.' },
+    { name: 'duration', label: 'How long it takes', short: 'Takes', type: 'text', maxLength: 60 },
+    { name: 'area', label: 'Where', type: 'text', maxLength: 90, help: 'For example: at your home, or in our shop.' },
+    { name: 'image', label: 'Main picture', type: 'image' },
+    { name: 'body', label: 'About this service', type: 'markdown' },
+    { name: 'steps', label: 'How it works', type: 'items', itemLabel: 'step', fields: [
+      { name: 'title', label: 'Title', type: 'text' },
+      { name: 'text', label: 'What happens', type: 'textarea' },
+    ] },
+    { name: 'included', label: 'Included', type: 'list' },
+    { name: 'excluded', label: 'Not included', type: 'list' },
+    { name: 'gallery', label: 'More pictures', type: 'images' },
+    { name: 'featured', label: 'Show on the home page', type: 'boolean' },
+    { name: 'order', label: 'Position in the list', type: 'number', help: 'Lower numbers come first.' },
+  ],
+  // What Google reads about a service.
+  jsonLd: (service, { url, description, business, image, currency }) => ({
+    '@type': 'Service', name: service.title, description, url, image, provider: business,
+    offers: service.price ? { '@type': 'Offer', price: service.price, priceCurrency: currency, url } : undefined,
+  }),
+};

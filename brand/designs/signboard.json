@@ -1,0 +1,19 @@
+{
+  "name": "Signboard",
+  "order": 1,
+  "for": "Shops, services and other local businesses",
+  "mood": "Bright and direct, like the yellow station boards of India.",
+  "colours": {
+    "board": "#ffc400",
+    "ink": "#17130a",
+    "paper": "#ffffff",
+    "wash": "#eef4f2",
+    "accent": "#0b5a50"
+  },
+  "heading": "Yatra One",
+  "body": "Mukta",
+  "corner": 4,
+  "pictures": "Bright daylight, real places, people small in the picture.",
+  "layout": "The yellow board with a black frame carries the most important words. Use it once per screen.",
+  "voice": "Simple, everyday English. Short sentences. Say what it is, what it costs and what to do next."
+}

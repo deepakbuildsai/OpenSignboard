@@ -1,0 +1,37 @@
+{
+  "name": "opensignboard",
+  "version": "0.3.0",
+  "description": "Free, SEO-first website kit for small businesses. Design it with AI, launch it on low-cost hosting, manage it without code.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node scripts/check-node.js && next dev",
+    "build": "node scripts/check-node.js && next build",
+    "start": "next start",
+    "check": "node scripts/check-node.js && node scripts/check.js",
+    "example": "node scripts/check-node.js && node scripts/example.js",
+    "design": "node scripts/check-node.js && node scripts/design.js",
+    "look": "node scripts/check-node.js && node scripts/look.js",
+    "deploy": "node scripts/check-node.js && node scripts/deploy.js",
+    "launch": "node scripts/check-node.js && node scripts/launch.js",
+    "doctor": "node scripts/doctor.js",
+    "seo-check": "node scripts/seo-check.js",
+    "test": "node --test --test-timeout=120000 tests/*.test.js",
+    "test:examples": "node tests/examples.js"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "markdown-it": "^15.2.2",
+    "mysql2": "^3.27.0",
+    "next": "^16.5.3",
+    "nodemailer": "^11.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "uqr": "^0.1.3"
+  }
+}

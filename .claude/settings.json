@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./.env.production)",
+      "Read(./launch/hosting-settings.env)",
+      "Read(./data/**)",
+      "Bash(git push *)"
+    ],
+    "ask": [
+      "Edit(/core/**)",
+      "Edit(/app/api/**)",
+      "Edit(/app/(admin)/**)",
+      "Bash(npm run deploy *)"
+    ],
+    "allow": [
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npm run check)",
+      "Bash(npm run seo-check *)",
+      "Bash(npm run look *)"
+    ]
+  }
+}

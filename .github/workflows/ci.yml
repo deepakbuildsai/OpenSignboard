@@ -1,0 +1,84 @@
+name: Test
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { database: sqlite, image: 'mariadb:11' }
+          - { database: mariadb, image: 'mariadb:11' }
+          - { database: mysql, image: 'mysql:8.4' }
+    services:
+      db:
+        image: ${{ matrix.image }}
+        env: { MYSQL_ROOT_PASSWORD: test, MYSQL_DATABASE: site }
+        ports: ['3306:3306']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - name: Wait for the database
+        run: for i in $(seq 60); do nc -z 127.0.0.1 3306 && sleep 5 && break; sleep 1; done
+      - run: npm test
+        env:
+          TEST_DATABASE_URL: ${{ matrix.database != 'sqlite' && 'mysql://root:test@127.0.0.1:3306/site' || '' }}
+
+  # Some hosts run the compact "standalone" build, which leaves out files that Next.js does not know about.
+  standalone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { OSB_STANDALONE: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+
+  # Every example website must build and pass the check.
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run test:examples
+
+  # A computer without Node.js, like the one of a new user: the start file must do everything.
+  start-files:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env: { OSB_NO_BROWSER: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: |
+          set "PATH=%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\WindowsPowerShell\v1.0"
+          "Start on Windows.bat" < nul
+      - name: Check on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: .tools\node\node.exe scripts\check.js
+      - name: Start and check on Mac and Linux
+        if: runner.os != 'Windows'
+        run: |
+          env PATH=/usr/bin:/bin:/usr/sbin:/sbin bash setup/unix.sh < /dev/null
+          PATH="$PWD/.tools/node/bin:$PATH" node scripts/check.js

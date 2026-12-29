@@ -1,0 +1,5 @@
+# Windows needs its own line endings in .bat files. Shell scripts must never have them.
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.command text eol=lf

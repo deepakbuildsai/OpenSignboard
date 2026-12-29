@@ -1,0 +1,14 @@
+node_modules/
+.next/
+/data/
+/launch/
+/look/
+/brand/files/
+.tools/
+.hostinger/
+.env
+.env.*
+!.env.example
+*.zip
+.DS_Store
+next-env.d.ts

@@ -1,0 +1,28 @@
+export default {
+  name: 'places',
+  singular: 'Place nearby',
+  plural: 'Places nearby',
+  path: '/nearby',
+  icon: 'pin',
+  sort: 'order',
+  intro: 'Where we send our guests, and how to get there.',
+  show: {
+    look: 'boards',
+    note: 'distance',
+    home: { title: 'What you can do here' },
+    ask: 'Ask us about {title}',
+    message: 'I would like to visit {title} during my stay.',
+    googleTitle: 'Places to visit nearby',
+    googleText: 'What to see around our house, how far it is, the best time of day to go, and what we would skip.',
+  },
+  fields: [
+    { name: 'title', label: 'Name of the place', type: 'text', required: true, maxLength: 60 },
+    { name: 'localName', label: 'Name in the local language', type: 'text', maxLength: 60 },
+    { name: 'summary', label: 'Short summary', type: 'textarea', required: true, maxLength: 220, help: 'One or two sentences. Shown on the page and in Google.' },
+    { name: 'distance', label: 'Distance', short: 'From here', type: 'text', maxLength: 60, help: 'For example: 20 minutes on foot.' },
+    { name: 'image', label: 'Main picture', type: 'image' },
+    { name: 'body', label: 'About this place', type: 'markdown' },
+    { name: 'order', label: 'Position in the list', type: 'number', help: 'Lower numbers come first.' },
+  ],
+  jsonLd: (place, { url, description, image }) => ({ '@type': 'TouristAttraction', name: place.title, alternateName: place.localName || undefined, description, url, image }),
+};

@@ -1,0 +1,56 @@
+export default {
+  name: 'tours',
+  singular: 'Tour',
+  plural: 'Tours',
+  path: '/tours',
+  icon: 'route',
+  sort: 'order',
+  intro: 'Every tour can be changed to suit your dates, pace and budget.',
+  // How tours look on the website, see site/items.jsx.
+  show: {
+    look: 'cards',
+    card: ['startsFrom', 'price'],
+    facts: ['days', 'startsFrom', 'bestMonths', 'price', 'priceNote', 'destination'],
+    home: { title: 'Tours we run most often' },
+    ask: 'Ask about this tour',
+    message: 'I am interested in "{title}".',
+    others: 'Other tours',
+    none: 'New tours are on the way. Send us your plan and we will build one for you.',
+    googleTitle: 'Tour packages with day-by-day plans and prices',
+    googleText: 'Compare our tours by length, starting point and price per person. Every route can be changed to suit your dates and group.',
+  },
+  fields: [
+    { name: 'title', label: 'Tour name', type: 'text', required: true, maxLength: 90, help: 'Include the place, for example "Kerala backwaters and hills, 6 days".' },
+    { name: 'summary', label: 'Short summary', type: 'textarea', required: true, maxLength: 220, help: 'One or two sentences. Shown on cards and in Google.' },
+    { name: 'destination', label: 'Destination', type: 'relation', to: 'destinations', back: 'Tours in {title}' },
+    { name: 'days', label: 'Length', type: 'number', unit: ['day', 'days'], min: 1, max: 90, required: true },
+    { name: 'price', label: 'Price per person', type: 'number', money: true, short: 'Per person', empty: 'Ask for price', help: 'Numbers only. Leave empty to show "Ask for price".' },
+    { name: 'priceNote', label: 'Price based on', type: 'text', maxLength: 90, help: 'For example: two people sharing a room.' },
+    { name: 'startsFrom', label: 'Starts from', short: 'From', type: 'text', maxLength: 90, help: 'For example: Kochi airport.' },
+    { name: 'bestMonths', label: 'Best months', type: 'text', maxLength: 60 },
+    { name: 'image', label: 'Main picture', type: 'image' },
+    { name: 'body', label: 'About this tour', type: 'markdown' },
+    { name: 'itinerary', label: 'Day by day', type: 'items', itemLabel: 'day', numbered: 'Day', fields: [
+      { name: 'title', label: 'Title', type: 'text' },
+      { name: 'text', label: 'What happens', type: 'textarea' },
+    ] },
+    { name: 'included', label: 'Included', type: 'list' },
+    { name: 'excluded', label: 'Not included', type: 'list' },
+    { name: 'gallery', label: 'More pictures', type: 'images' },
+    { name: 'featured', label: 'Show on the home page', type: 'boolean' },
+    { name: 'order', label: 'Position in the list', type: 'number', help: 'Lower numbers come first.' },
+  ],
+  // What Google reads about a tour.
+  jsonLd: (tour, { url, description, business, image, currency }) => ({
+    '@type': 'TouristTrip',
+    name: tour.title,
+    description,
+    url,
+    image,
+    provider: business,
+    itinerary: tour.itinerary.length
+      ? { '@type': 'ItemList', itemListElement: tour.itinerary.map((day, i) => ({ '@type': 'ListItem', position: i + 1, name: day.title })) }
+      : undefined,
+    offers: tour.price ? { '@type': 'Offer', price: tour.price, priceCurrency: currency, url } : undefined,
+  }),
+};

@@ -1,0 +1,46 @@
+export default {
+  name: 'services',
+  singular: 'Service',
+  plural: 'Services',
+  path: '/services',
+  icon: 'tag',
+  sort: 'order',
+  intro: 'More than a counter: what we can do for you, and how it works.',
+  // How services look on the website, see site/items.jsx.
+  show: {
+    look: 'cards',
+    card: ['price', 'duration'],
+    facts: ['price', 'priceNote', 'duration', 'area'],
+    home: { title: 'How we can help' },
+    ask: 'Ask about this service',
+    message: 'I am interested in "{title}".',
+    others: 'Other services',
+    none: 'Our list of services is on the way. Tell us what you need, and we will help you directly.',
+    googleTitle: 'Pharmacy services and home delivery',
+    googleText: 'Home delivery, reminders for regular medicines and simple health checks: what we offer, how it works and what you need to bring.',
+  },
+  fields: [
+    { name: 'title', label: 'Name of the service', type: 'text', required: true, maxLength: 90 },
+    { name: 'summary', label: 'Short summary', type: 'textarea', required: true, maxLength: 220, help: 'One or two sentences. Shown on cards and in Google.' },
+    { name: 'price', label: 'Price', type: 'number', money: true, from: true, empty: 'Ask us', help: 'Numbers only. It is shown as "From". Leave empty to show "Ask us".' },
+    { name: 'priceNote', label: 'Price includes', type: 'text', maxLength: 90, help: 'For example: visit and one hour of work.' },
+    { name: 'duration', label: 'How long it takes', short: 'Takes', type: 'text', maxLength: 60 },
+    { name: 'area', label: 'Where', type: 'text', maxLength: 90, help: 'For example: at the counter, or at your home.' },
+    { name: 'image', label: 'Main picture', type: 'image' },
+    { name: 'body', label: 'About this service', type: 'markdown' },
+    { name: 'steps', label: 'How it works', type: 'items', itemLabel: 'step', fields: [
+      { name: 'title', label: 'Title', type: 'text' },
+      { name: 'text', label: 'What happens', type: 'textarea' },
+    ] },
+    { name: 'included', label: 'Included', type: 'list' },
+    { name: 'bring', label: 'Please bring', type: 'list' },
+    { name: 'gallery', label: 'More pictures', type: 'images' },
+    { name: 'featured', label: 'Show on the home page', type: 'boolean' },
+    { name: 'order', label: 'Position in the list', type: 'number', help: 'Lower numbers come first.' },
+  ],
+  // What Google reads about a service.
+  jsonLd: (service, { url, description, business, image, currency }) => ({
+    '@type': 'Service', name: service.title, description, url, image, provider: business,
+    offers: service.price ? { '@type': 'Offer', price: service.price, priceCurrency: currency, url } : undefined,
+  }),
+};
