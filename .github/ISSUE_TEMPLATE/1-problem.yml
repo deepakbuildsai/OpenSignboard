@@ -1,0 +1,30 @@
+name: 🛠️ Something does not work
+description: Tell us what happened. You do not need technical words.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "You can write in English, हिंदी or मराठी. **This page is public:** please hide passwords, codes, phone numbers and customer details."
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you want to do, and what happened?
+      placeholder: I double-clicked "Start on Windows". A black window opened and closed again.
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options: [Starting it for the first time, Choosing an example, Designing with AI, The admin, Putting it on the internet, The website itself, Somewhere else]
+    validations: { required: true }
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Which computer?
+      options: [Windows, Mac, Linux, Phone or tablet, I do not know]
+    validations: { required: true }
+  - type: textarea
+    id: message
+    attributes:
+      label: Message or photo of the screen (if you have one)
+      description: Copy the text, or drag a photo into this box.

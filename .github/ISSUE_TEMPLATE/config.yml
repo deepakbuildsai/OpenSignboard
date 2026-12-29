@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🙋 I have a question · मुझे सवाल पूछना है · मला प्रश्न विचारायचा आहे
+    url: https://github.com/deepakbuildsai/OpenSignboard/discussions
+    about: Ask in English, Hindi or Marathi. No question is too simple.
+  - name: 🔒 I found a security problem
+    url: https://github.com/deepakbuildsai/OpenSignboard/security/advisories/new
+    about: Please report it here in private, not as a public issue.

@@ -6,7 +6,7 @@ Thank you for helping small businesses get online.
 2. `npm install`, then `npm run dev`.
 3. Before a pull request, run `npm run build && npm test`.
 
-What helps most: templates for new kinds of business, tested guides for other hosts, translations, and reports from real launches.
+What helps most: examples for new kinds of business (copy a folder in `examples/`), tested guides for other hosts, better Hindi and Marathi texts, and reports from real launches. Commands and limits are in [docs/DEVELOPERS.md](docs/DEVELOPERS.md).
 
 Some rules:
 

@@ -1,152 +1,184 @@
+<div align="center">
+
+<img src="docs/images/banner.webp" alt="OpenSignboard: a yellow signboard next to example websites for a clinic, a restaurant and a salon" width="100%">
+
 # OpenSignboard
 
-**AI designs your website. OpenSignboard makes it a real business website.**
+**Make a real website for your business. Free, and without coding.**
 
-Tell an AI helper about your business, and it designs the website. Everything that is hard to get right is here already, free and ready to use: a safe login, an admin to change texts, prices and photos, SEO for Google, backups, and one command to go online.
+Tell an AI helper about your shop, clinic or restaurant. It builds the website.<br>
+After that, you change prices, photos and texts yourself.
 
-You do not need to know how to code. It starts as a neutral website for any small business, with ten complete examples to begin from: restaurant, shop, clinic, pharmacy, coaching, salon, gym, homestay, travel agency and general services.
+**English** &nbsp;·&nbsp; [हिंदी + English](README.hi.md) &nbsp;·&nbsp; [मराठी + English](README.mr.md)
 
-> **Version 0.3, early.** The tests pass on SQLite, MariaDB and MySQL. A test site runs on Hostinger, and its content and pictures survived an update. The one-command deploy has updated that site; creating a brand-new site with it has only been tested against a stand-in. The start files for Windows and Mac have not been tried on a real Windows computer or Mac yet. Please report what you find.
+<a href="https://github.com/deepakbuildsai/OpenSignboard/archive/refs/heads/main.zip"><img src="docs/images/download-en.png" alt="Download the free ZIP" height="46"></a>
+&nbsp;
+<a href="https://github.com/deepakbuildsai/OpenSignboard"><img src="docs/images/star-en.png" alt="Give a star on GitHub" height="46"></a>
 
-## From zero to online
+[See examples](#-pick-your-business) &nbsp;·&nbsp; [Start in 5 steps](#-start-in-5-steps) &nbsp;·&nbsp; [What it costs](#-what-it-costs) &nbsp;·&nbsp; [Questions](#-questions-people-ask) &nbsp;·&nbsp; [Get help](#-get-help)
 
-### 1. Start it
+</div>
 
-Download this project (green **Code** button > **Download ZIP**), unpack it, and open the folder.
+## 👋 Who is it for?
 
-| Your computer | Do this |
+You have a business, and you want customers to find you on the internet. You are not a programmer.
+
+- ✅ Your **own website**, not a page inside somebody else's app
+- ✅ **Call**, **WhatsApp** and **enquiry form** for your customers
+- ✅ A simple **admin** to change prices, photos and texts
+- ✅ Made to be **found on Google**
+- ✅ Works well on **phones**
+
+## 🏪 Pick your business
+
+Start from an example that is close to yours, and change it. You do not begin with an empty page.
+
+<img src="docs/images/examples.webp" alt="Eight example websites: restaurant, shop, clinic, pharmacy, coaching, salon, gym and homestay" width="100%">
+
+| Your business | What is ready for you |
 |---|---|
-| **Windows 10 or 11** | Double-click **Start on Windows**. If Windows warns you: **More info > Run anyway** |
-| **Mac** | Double-click **Start on Mac**. If macOS blocks it: **System Settings > Privacy & Security > Open Anyway** |
-| **Linux** | In a terminal: `bash start-linux.sh` |
+| 🍛 **Restaurant, café** | Menu with prices, table requests, parties |
+| 👗 **Shop, boutique** | Products with prices and sizes |
+| 🩺 **Clinic, doctor** | Treatments, doctors, appointment requests |
+| 💊 **Pharmacy** | Services, products, home delivery |
+| 📚 **Coaching, tuition** | Courses, times, fees, teachers |
+| 💇 **Salon, parlour** | Price list, bridal packages |
+| 🏋️ **Gym, yoga** | Classes, membership prices, trainers |
+| 🏡 **Hotel, homestay** | Rooms with prices, places nearby |
+| 🧳 **Travel agency** | Tours with day-by-day plans |
+| 🔧 **Any other business** | Services with prices |
 
-It installs what is missing inside this folder, starts your website on your computer, and opens it. The warnings appear because the file comes from the internet and is not signed; you can read what it does in [setup/](setup).
+## 🚀 Start in 5 steps
 
-After that you see a menu:
+**1. Download it.** Click [**Download ZIP**](https://github.com/deepakbuildsai/OpenSignboard/archive/refs/heads/main.zip). Then unpack it: right-click the file and choose **Extract all** (on a Mac, double-click it).
 
-```text
-1. Open my website
-2. Open the admin, to change texts, prices and pictures
-3. Design it with AI
-4. Check it for problems
-5. Put it on the internet (Hostinger)
-6. Upload my brand and design my website (optional)
-7. Start from an example: restaurant, shop, clinic, coaching…
-8. Quit
-```
+**2. Start it.** Open the folder and double-click:
 
-### 2. Start from an example (optional)
+| Computer | File | If you see a warning |
+|---|---|---|
+| **Windows** | `Start on Windows` | **More info**, then **Run anyway** |
+| **Mac** | `Start on Mac` | **System Settings > Privacy & Security > Open Anyway** |
+| **Linux** | type `bash start-linux.sh` | |
 
-Choose **7** and pick the business that is closest to yours. Your website then has the right pages, admin screens, enquiry questions and example texts, so there is less to change.
+The first start needs internet and a few minutes. Then the example website opens in your browser, and a menu appears. *(You see the warning because the file comes from the internet and is not signed.)*
 
-| Example | What it brings |
+**3. Pick your business.** Type **7** in the menu and choose an example.
+
+**4. Let AI make it yours.** Type **3** in the menu. Then write in your own words, for example:
+
+> I am not a programmer. Help me build a website for my restaurant in Pune. People should call or send a WhatsApp message to book a table.
+
+**5. Put it on the internet.** Type **5** in the menu. You sign in to Hostinger and say yes. The website gets a free address first. You can add your own, such as `www.your-shop.com`, later.
+
+> [!TIP]
+> Stuck at any step? Copy the message on your screen into your AI helper and write: *"Explain this in simple words and help me."*
+
+## 🎨 Make it look like your brand
+
+Type **6** in the menu. Upload your logo and photos, answer a few questions, and see your design. **You decide before anything changes.** You can also skip this and keep the ready design.
+
+<img src="docs/images/design.webp" alt="Three steps: the example website, the page to upload a logo and photos, and the website in the colours of the brand" width="100%">
+
+## ✏️ Change it yourself, any time
+
+New price? New photo? Open the **admin** on your computer or phone, change it and save. It is on your website at once. You do not need AI for this.
+
+<img src="docs/images/admin.webp" alt="The admin: editing a dish with its price and photo on a computer, and new enquiries on a phone" width="100%">
+
+## 💰 What it costs
+
+| | |
 |---|---|
-| `general` | Services with prices, steps and what is included. This is how every website starts |
-| `restaurant` | Menu in sections with prices, vegetarian and spice marks, parties, table requests |
-| `shop` | Products with prices, sizes and materials. Customers ask, call or visit |
-| `clinic` | Treatments, doctors with consulting hours, appointment requests |
-| `pharmacy` | Services, product ranges, home delivery |
-| `coaching` | Courses with times and fees, teachers, trial lessons |
-| `salon` | Price list in groups, packages for special days |
-| `gym` | Classes, membership prices, trainers |
-| `homestay` | Rooms with prices, places nearby |
-| `travel` | Tours with day-by-day plans, destinations |
+| **OpenSignboard** | **Free.** You may also use it for your business and for your customers |
+| **Website hosting** | You pay a hosting company, for example Hostinger. You need a plan for web apps |
+| **AI helper** | You need your own account. The Claude app needs a paid plan for this work |
+| **Your own address** (`www…`) | Paid every year. You can start without it |
 
-Names, prices and texts in the examples are invented, and the pictures are drawings. Replace them with your own. Your business is not in the list? Stay with `general`, and the AI adds what is missing.
+We do not sell you anything, and we get no money when you buy hosting.
 
-### 3. Design it with AI
+## ❓ Questions people ask
 
-Choose **3**, or open the folder in the Claude app, Codex, Cursor or another AI program that can edit files. Then write what you want in your own words:
+<details>
+<summary><b>Do I need to know coding?</b></summary><br>
 
-> I am not a programmer. Help me build my website. I run a dental clinic in Nashik with three doctors. People should call or send a WhatsApp message.
+No. You use a menu, write to the AI in normal words, and fill in simple forms. The first start and going online need a little patience.
+</details>
 
-**Colours and style are optional.** Keep the default design, or choose **6**: upload your logo, photos or brand guide, answer a few questions in normal words, and watch your own design take shape. Use it at once, or let the AI design with it. Your website changes only after you say yes. More: [brand/README.md](brand/README.md).
+<details>
+<summary><b>Which AI can I use?</b></summary><br>
 
-You can also give it a model:
+The [Claude app](https://claude.com/download) is the easiest. Claude Code, Codex, Cursor and other AI programs that can change files on your computer also work. A normal AI chat in the browser cannot do it. More: [guide for AI helpers](docs/AI-GUIDE.md).
+</details>
 
-> Make it look like this Figma design: *(link)*
->
-> I like the calm style of *(website address)*. Use it as a direction for my clinic.
+<details>
+<summary><b>Can customers pay or shop on the website?</b></summary><br>
 
-The AI asks a few questions, shows a plan, builds, looks at its own work on a computer and a phone, and runs the checks. More prompts, and how this works: [docs/AI-GUIDE.md](docs/AI-GUIDE.md).
+No. There is no online payment, shopping cart or live booking. Customers call, use WhatsApp or send an enquiry. If you need a full online shop, use WooCommerce or Shopify.
+</details>
 
-### 4. Put it online
+<details>
+<summary><b>Will I be number 1 on Google?</b></summary><br>
 
-Get a [Hostinger plan for web apps](https://www.hostinger.com/web-apps-hosting), then choose **5** in the menu. You sign in to Hostinger in your browser and say yes. The rest happens by itself: a new website with a free address, the upload, the settings and the database. At the end you choose your password.
+Nobody can promise that. The website does the technical part for Google. Good texts, real reviews and a free [Google Business Profile](https://www.google.com/business/) matter just as much.
+</details>
 
-Later changes go online the same way. Your content, pictures and settings stay. GitHub is not needed.
+<details>
+<summary><b>Can the website be in Hindi or Marathi?</b></summary><br>
 
-Your own domain, email alerts, and doing it by hand: [docs/HOSTINGER.md](docs/HOSTINGER.md).
+Yes. You can write all texts in any language, and the included letters support Hindi and Marathi. A website has one main language. A few fixed words, such as the fields of the enquiry form, start in English. Ask your AI helper to translate them, too. The admin is in English.
+</details>
 
-### What stays with you
+<details>
+<summary><b>Who owns the website?</b></summary><br>
 
-Paying for hosting, a domain and an AI plan. Signing in. Saying yes before anything goes live. And the things only you know: real photos, prices and facts.
+You do. The files, texts, photos and customer enquiries are yours. You can download a backup and move to another hosting company.
+</details>
 
-## Who it is for
+<details>
+<summary><b>Is it safe?</b></summary><br>
 
-| You are | What you get |
-|---|---|
-| **A business owner who wants to do it alone** | AI for the design, a menu instead of commands, and an admin in plain words. The website and its data belong to you |
-| **A freelancer or small agency** | A finished base for every client. You change the design and hand over an admin the client can use |
-| **Building with Claude Code, Codex or another AI agent** | Rules, playbooks and checks, so the AI is free in the design and cannot quietly break login, uploads or SEO |
+It has a protected login, two-step login, limits against password guessing, and daily copies. Use a long password and keep your backups private. More: [Security](SECURITY.md).
+</details>
 
-## What is included
+<details>
+<summary><b>I build websites for others. Can I use it?</b></summary><br>
 
-**Design freedom.** AI may change everything visitors see: layout, colours, fonts, pages, animations and new kinds of content. Login, database, uploads and SEO live in `core/`, separate from the design.
+Yes, also for paid work. Use a new copy for each customer, and hand over an admin that they understand.
+</details>
 
-**Content.** Pages, services or the kinds your business needs, articles, testimonials and questions. Drafts, planned publishing, the last 20 versions, a picture library, and an enquiries inbox with email alerts and a download for Excel. Changes appear at once, without a new deploy.
+> [!NOTE]
+> This is version 0.3, an early version. Automatic tests cover the website, all ten examples and the start files. AI also makes mistakes, so look at your website yourself before your customers do.
 
-**Google.** Full content in the HTML, clean addresses, titles, descriptions, sitemap, structured data, forwarding when a page is renamed, and an SEO check that says what to improve in plain words.
+## 🙋 Get help
 
-**Safety.** Owner and editor accounts, two-step login, limits against password guessing, daily copies, backup and restore with one file. Pictures are stored where an update cannot delete them. The deploy command refuses to touch a website that is not OpenSignboard.
+- **A question?** [Ask here](https://github.com/deepakbuildsai/OpenSignboard/discussions). You can write in English, हिंदी or मराठी.
+- **Something does not work?** [Tell us](https://github.com/deepakbuildsai/OpenSignboard/issues/new/choose). A photo of your screen helps. Hide passwords and customer details first.
+- **Going online in detail:** [Hostinger guide](docs/HOSTINGER.md)
 
-**Checks.** Before anything goes online, `npm run check` reads the design rules, builds the site, and uses a private copy like an owner and a visitor. It works for every kind of business.
+<div align="center">
 
-## How big can it get?
+---
 
-It is made for one business on one low-cost server. In our test on two cores of a desktop PC, a site with 100 tours served about 150 pages per second. With 5,000 tours it was about 70 to 95 per second, and memory use grew to 1.2 GB. Shared hosting is slower. Hundreds of pages are comfortable, a few thousand are possible, and tens of thousands need another tool.
+### ⭐ Did you like it?
 
-## When something else is better
+**One star helps the next shop owner find this project.** It is free and takes one click.
 
-- **WordPress** has thousands of plugins and themes. Choose it if you need one of them, such as a full online shop.
-- **A website builder** such as Wix is easier if you never want to see a folder or talk to an AI.
-- **[EmDash](https://github.com/emdash-cms/emdash)** is a larger open-source CMS with plugins, made with Cloudflare in mind.
+<a href="https://github.com/deepakbuildsai/OpenSignboard"><img src="docs/images/star-en.png" alt="Give a star on GitHub" height="46"></a>
+&nbsp;
+<a href="https://github.com/deepakbuildsai"><img src="docs/images/follow-en.png" alt="Follow deepakbuildsai on GitHub" height="46"></a>
 
-## What it does not do
+<sub>Sign in to GitHub, then click <b>Star</b> at the top right of this page. Follow to hear about new examples.</sub><br>
+<sub>Made a website with it? <a href="https://github.com/deepakbuildsai/OpenSignboard/discussions">Show us</a>, we would love to see it.</sub>
 
-- It cannot promise a position in Google. Useful texts, real reviews and a Google Business Profile matter as much as the technology.
-- No online payment, live booking or shop. Visitors send an enquiry, call or use WhatsApp.
-- No plugins and no drag-and-drop page editor. New features are added in code, usually by an AI helper.
-- One language per website.
-- AI makes mistakes. The checks catch many, not all. Look at your website yourself before customers do.
+---
 
-## For developers
+</div>
 
-Node.js 22.13 or newer.
+## 🧑‍💻 For developers
 
-```bash
-npm install
-npm run dev      # http://localhost:3000, admin under /admin
-npm run check    # rules, build and a real test run
-npm run look -- http://localhost:3000   # pictures and facts of any page
-npm run design   # upload brand files, answer questions, get a design
-npm run deploy   # Hostinger, first time and updates
-npm run launch   # ZIP and settings for another host
-```
+Next.js 16, React 19, SQLite or MySQL, no build service and no tracking. Commands, limits and plans are in [docs/DEVELOPERS.md](docs/DEVELOPERS.md), and how it works is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Help is welcome: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-How it works: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Help is welcome: [CONTRIBUTING.md](CONTRIBUTING.md).
+[![Tests](https://github.com/deepakbuildsai/OpenSignboard/actions/workflows/ci.yml/badge.svg)](https://github.com/deepakbuildsai/OpenSignboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/licence-MIT-0b5a50)](LICENSE)
 
-## Next steps
-
-- [ ] First real business websites, and guides for other hosts
-- [ ] A public demo
-- [ ] `core/` as an npm package, so a website gets updates with one command
-- [ ] Templates for clinics, restaurants and coaching centres
-- [ ] More than one language per website
-- [ ] A way for AI helpers to write content through the admin, with the owner's approval
-
-## Licence
-
-[MIT](LICENSE). The fonts Yatra One and Mukta are under the SIL Open Font License (`site/fonts`). The example pictures were drawn for this project and are covered by the MIT licence.
-
-Hostinger, WordPress, Wix, Cloudflare, Figma, Claude and Codex are trademarks of their owners. This project is independent and not connected to them.
+<sub>[MIT licence](LICENSE). The fonts Yatra One and Mukta are under the SIL Open Font License. The businesses, names and prices in the examples are invented, and the drawings were made for this project. Hostinger, WhatsApp, Google, Claude, Codex, Cursor, Shopify and WooCommerce are trademarks of their owners. This project is independent and not connected to them.</sub>

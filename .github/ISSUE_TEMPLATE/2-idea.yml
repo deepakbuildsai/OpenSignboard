@@ -1,0 +1,15 @@
+name: 💡 I have an idea, or my business is missing
+description: Suggest an example for your kind of business, or something that would help you.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you?
+      placeholder: "An example for a photo studio. Customers ask for prices for weddings and want to see albums."
+    validations: { required: true }
+  - type: input
+    id: business
+    attributes:
+      label: What kind of business do you have?
+      placeholder: Photo studio

@@ -1,7 +1,28 @@
 {
   "name": "opensignboard",
   "version": "0.3.0",
-  "description": "Free, SEO-first website kit for small businesses. Design it with AI, launch it on low-cost hosting, manage it without code.",
+  "description": "Free website kit for small businesses. Design it with AI, put it online with one command, and manage it without code.",
+  "keywords": [
+    "small-business",
+    "website-builder",
+    "website-template",
+    "cms",
+    "nextjs",
+    "ai",
+    "claude-code",
+    "seo",
+    "hostinger",
+    "restaurant-website",
+    "clinic-website",
+    "hindi",
+    "marathi"
+  ],
+  "homepage": "https://github.com/deepakbuildsai/OpenSignboard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepakbuildsai/OpenSignboard.git"
+  },
+  "bugs": "https://github.com/deepakbuildsai/OpenSignboard/issues",
   "license": "MIT",
   "private": true,
   "type": "module",
